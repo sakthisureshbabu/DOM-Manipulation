@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class List</title>
+</head>
+<body>
+    <h1 id="title" class="main message">javaScript DOM</h1>
+
+    <script>
+        let title = document.getElementById('title');
+        title.classList.add('new', 'new_2');
+        console.log(title.classList);
+        if(title.classList.contains('new'))
+            title.classList.remove('new');
+        console.log(title.classList);
+        title.classList.replace("message", "msg");
+        console.log(title.classList);
+        // toggle() - removes if the class is present, add if not present
+        title.classList.toggle("message");
+        title.classList.toggle("new_2");
+        console.log(title.classList);
+    </script>
+</body>
+</html>

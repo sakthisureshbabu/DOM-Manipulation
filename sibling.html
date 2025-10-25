@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Children</title>
+</head>
+<body>
+    <div class="title">
+        <p>Welcome to DOM 1</p>
+        <p id="second">Welcome to DOM 2</p>
+        <p>Welcome to DOM 3</p>
+        <p>Welcome to DOM 4</p>
+    </div>
+    <script>
+        let second = document.querySelector('#second');
+        console.log(second.previousElementSibling);
+        console.log(second.nextElementSibling);
+    </script>
+</body>
+</html>
